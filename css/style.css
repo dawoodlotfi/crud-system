@@ -1,0 +1,14 @@
+:root{
+--main-color:RGB(35, 134, 200);
+/*--main-font:"Story Script", sans-serif;;*/
+}
+
+.main{
+    background-image:linear-gradient(to top ,var(--main-color), transparent) ;
+    font-family: var(--main-font);
+    min-height: 100vh;
+}
+.form-control:focus{
+    border-color: RGB(35, 134, 200);
+    box-shadow:0 0 0 0.25rem RGB(35, 134, 200) !important ; 
+} 

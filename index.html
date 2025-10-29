@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAWOOD</title>
+    <!----font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap" rel="stylesheet">
+    <!-------icon-->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-------bootstap-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-------bootstap-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container-fluid main ">
+   
+    <p class="h2 text-center p-2 "> hello <span id="element"></span></p>
+    <div class="container border-black">
+
+
+
+      <!-------name input-->
+        <div class="form-floating mb-3">
+  <input onblur="validion(this)" type="text" class="form-control " required id="name" placeholder="name">
+  <div class="alert mt-2 alert-danger d-none" id="ddd">
+    <p>enter frist later capital and 5 letter then</p>
+
+  </div>
+  <label for="name">name</label>
+</div>
+
+
+
+
+<!-------price input-->
+<div class="form-floating mb-3">
+  <input onblur="validion(this)" type="number" class="form-control" id="price" placeholder="Password">
+  <div class="alert mt-2 alert-danger d-none" id="ddd">
+    <p>enter price at least 4 part</p>
+
+  </div>
+  <label for="price">price</label>
+</div>
+
+
+
+<!-------name input-->
+<div class="form-floating mb-3">
+  <input accept="image/*" type="file" class="form-control" id="image" placeholder="Password">
+  <label for="image">image</label>
+</div>
+
+<div class="form-floating mb-3">
+  <input oninput="validion(this)" type="text" class="form-control" list="group" id="select" placeholder="select">
+ 
+  <label for="select">select</label>
+  <datalist id="group">
+
+    <option value="tv"></option>
+    <option value="mobile"></option>
+    <option value="laptop"></option>
+    <option value="tablat"></option>
+  
+  </datalist>
+
+
+
+</div>
+
+
+
+  <div class="form-floating mb-3">
+  <textarea oninput="validion(this)" class="form-control" placeholder="Leave a comment here" id="describe"></textarea>
+  <label for="describe">Comments</label>
+</div>
+
+
+
+    <button id="btnCreate" onclick="create()" type="button" class="btn form-control-lg btn-outline-dark fs-4 my-2">create</button>
+    <button id="btnUpdata" onclick="updata_save(my_index)" type="button" class="btn form-control-lg d-none btn-outline-success fs-4 my-2">uptada</button>
+
+    <button onclick="clear_input()" type="button" class="btn form-control-lg  btn-outline-danger fs-4 my-3">clear</button>
+    </div>
+
+
+
+    <div class="form-floating w-50 m-auto p-2 ">
+  <input oninput="search_all_item()" type="search" class="form-control"  id="search" placeholder="search">
+  <label for="search">search</label>
+</div>
+
+   <div class="container">
+
+    <div class="row g-3" id="show" >
+       
+        </div>
+       
+      </div>
+    </div>
+
+   </div>
+
+
+
+</div>    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!------------------------------------------------------------>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    
+    <!---typed-->
+    
+
+  <!-- Load library from the CDN -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <!-- Setup and start animation! -->
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['i am Dawood', 'my system'],
+      typeSpeed: 50,
+        loop: true,
+      loopCount: Infinity,
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</body>
+</html>
